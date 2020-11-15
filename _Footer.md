@@ -1,6 +1,6 @@
 ## Table of content
 
-- [Heading](/Data Access Layer)
+- [Heading](Data Access Layer)
   * [Sub-heading](#sub-heading)
     + [Sub-sub-heading](#sub-sub-heading)
 - [Heading](#heading-1)
